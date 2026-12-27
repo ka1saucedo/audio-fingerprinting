@@ -1,0 +1,23 @@
+Generating song library ...
+N=  10  index     6.9 ms  brute      9.2 ms  speedup   1.3x  acc 1.00/1.00  postings 116296
+N=  25  index     6.5 ms  brute     14.6 ms  speedup   2.2x  acc 1.00/1.00  postings 284813
+N=  50  index     7.2 ms  brute     26.3 ms  speedup   3.7x  acc 0.95/1.00  postings 587145
+N= 100  index     9.7 ms  brute     52.3 ms  speedup   5.4x  acc 1.00/1.00  postings 1169733
+N= 200  index    13.9 ms  brute    105.9 ms  speedup   7.6x  acc 1.00/1.00  postings 2303278
+N= 400  index    19.7 ms  brute    198.5 ms  speedup  10.1x  acc 1.00/1.00  postings 4629635
+SNR   10 dB  index 1.00  brute 1.00
+SNR    5 dB  index 1.00  brute 1.00
+SNR    0 dB  index 1.00  brute 1.00
+SNR   -5 dB  index 1.00  brute 1.00
+SNR  -10 dB  index 1.00  brute 1.00
+SNR  -15 dB  index 0.57  brute 0.75
+SNR  -20 dB  index 0.03  brute 0.10
+phone simulation (band-pass + echo + 0 dB noise): index 1.00
+clip 1s @ -10 dB  index 0.25
+clip 2s @ -10 dB  index 0.70
+clip 3s @ -10 dB  index 0.85
+clip 5s @ -10 dB  index 0.97
+clip 8s @ -10 dB  index 1.00
+dict {'build_s': 2.2749833279999905, 'query_ms': 6.547561999980189}
+custom {'build_s': 6.61335740200002, 'query_ms': 7.829536999992115, 'load_factor': 0.40285587310791016, 'longest_chain': 5, 'buckets': 1048576}
+Saved results/benchmark.json and figures/bench_*.png

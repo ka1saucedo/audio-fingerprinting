@@ -1,0 +1,167 @@
+{
+  "scaling": [
+    {
+      "n_songs": 10,
+      "hours": 0.08333333333333333,
+      "index_query_ms": 6.91219349999983,
+      "brute_query_ms": 9.205291500002488,
+      "index_acc": 1.0,
+      "brute_acc": 1.0,
+      "index_build_s": 1.1378407190000104,
+      "brute_build_s": 0.3172864050000044,
+      "postings": 116296,
+      "distinct_hashes": 100446,
+      "avg_postings_per_hash": 1.1577962288194652,
+      "median_candidates": 1312.0,
+      "brute_bytes": 4782080
+    },
+    {
+      "n_songs": 25,
+      "hours": 0.20833333333333334,
+      "index_query_ms": 6.498385500002257,
+      "brute_query_ms": 14.584095000003572,
+      "index_acc": 1.0,
+      "brute_acc": 1.0,
+      "index_build_s": 3.0377497439999956,
+      "brute_build_s": 0.7082044980000006,
+      "postings": 284813,
+      "distinct_hashes": 226601,
+      "avg_postings_per_hash": 1.2568920702026911,
+      "median_candidates": 1738.0,
+      "brute_bytes": 11955200
+    },
+    {
+      "n_songs": 50,
+      "hours": 0.4166666666666667,
+      "index_query_ms": 7.1998765000031995,
+      "brute_query_ms": 26.341928499995504,
+      "index_acc": 0.95,
+      "brute_acc": 1.0,
+      "index_build_s": 7.566224569999989,
+      "brute_build_s": 1.3865653789999897,
+      "postings": 587145,
+      "distinct_hashes": 422425,
+      "avg_postings_per_hash": 1.389939042433568,
+      "median_candidates": 3103.0,
+      "brute_bytes": 23910400
+    },
+    {
+      "n_songs": 100,
+      "hours": 0.8333333333333334,
+      "index_query_ms": 9.72158900000153,
+      "brute_query_ms": 52.3403049999942,
+      "index_acc": 1.0,
+      "brute_acc": 1.0,
+      "index_build_s": 11.765345303000004,
+      "brute_build_s": 3.072050453000003,
+      "postings": 1169733,
+      "distinct_hashes": 730980,
+      "avg_postings_per_hash": 1.6002257243700237,
+      "median_candidates": 5536.0,
+      "brute_bytes": 47820800
+    },
+    {
+      "n_songs": 200,
+      "hours": 1.6666666666666667,
+      "index_query_ms": 13.917145500002448,
+      "brute_query_ms": 105.91603950000206,
+      "index_acc": 1.0,
+      "brute_acc": 1.0,
+      "index_build_s": 24.176651631000013,
+      "brute_build_s": 6.253036916000013,
+      "postings": 2303278,
+      "distinct_hashes": 1165228,
+      "avg_postings_per_hash": 1.9766758093694967,
+      "median_candidates": 9663.5,
+      "brute_bytes": 95641600
+    },
+    {
+      "n_songs": 400,
+      "hours": 3.3333333333333335,
+      "index_query_ms": 19.739731499996083,
+      "brute_query_ms": 198.5493005000052,
+      "index_acc": 1.0,
+      "brute_acc": 1.0,
+      "index_build_s": 52.09809496700001,
+      "brute_build_s": 11.661935147000008,
+      "postings": 4629635,
+      "distinct_hashes": 1720994,
+      "avg_postings_per_hash": 2.6900936319359627,
+      "median_candidates": 18398.5,
+      "brute_bytes": 191283200
+    }
+  ],
+  "noise": [
+    {
+      "snr": 10,
+      "index_acc": 1.0,
+      "brute_acc": 1.0
+    },
+    {
+      "snr": 5,
+      "index_acc": 1.0,
+      "brute_acc": 1.0
+    },
+    {
+      "snr": 0,
+      "index_acc": 1.0,
+      "brute_acc": 1.0
+    },
+    {
+      "snr": -5,
+      "index_acc": 1.0,
+      "brute_acc": 1.0
+    },
+    {
+      "snr": -10,
+      "index_acc": 1.0,
+      "brute_acc": 1.0
+    },
+    {
+      "snr": -15,
+      "index_acc": 0.575,
+      "brute_acc": 0.75
+    },
+    {
+      "snr": -20,
+      "index_acc": 0.025,
+      "brute_acc": 0.1
+    }
+  ],
+  "phone_sim_acc": 1.0,
+  "clip_length": [
+    {
+      "clip_sec": 1,
+      "index_acc": 0.25
+    },
+    {
+      "clip_sec": 2,
+      "index_acc": 0.7
+    },
+    {
+      "clip_sec": 3,
+      "index_acc": 0.85
+    },
+    {
+      "clip_sec": 5,
+      "index_acc": 0.975
+    },
+    {
+      "clip_sec": 8,
+      "index_acc": 1.0
+    }
+  ],
+  "backends": {
+    "dict": {
+      "build_s": 2.2749833279999905,
+      "query_ms": 6.547561999980189
+    },
+    "custom": {
+      "build_s": 6.61335740200002,
+      "query_ms": 7.829536999992115,
+      "load_factor": 0.40285587310791016,
+      "longest_chain": 5,
+      "buckets": 1048576
+    }
+  }
+}

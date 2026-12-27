@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Audio written by demo.py --save-clips
+clips/
+
+# macOS
+.DS_Store
+._*

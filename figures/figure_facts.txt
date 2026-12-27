@@ -1,0 +1,5 @@
+peaks_in_6s=210 cells=94208
+example_pair f1=164 f2=207 dt=18 t_anchor=73
+match=Track 004 (id 3) at 12.00s, score 137/746 hashes
+wrong_id=11
+index_stats={'songs': 20, 'distinct_hashes': 188583, 'postings': 233132, 'avg_postings_per_hash': 1.236230201025543}
